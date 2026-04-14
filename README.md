@@ -156,3 +156,6 @@ The full academic report (PDF) with detailed methodology, results, and business 
 
 **Group 21** — Data Mining I, Master's in Data Science & Advanced Analytics  
 Nova IMS — Universidade Nova de Lisboa (2025/2026)
+
+- [Diogo Vasconcelos](https://github.com/diogovasconcelosmerca)
+- [Madalina Noje](https://github.com/madalinanoje)
