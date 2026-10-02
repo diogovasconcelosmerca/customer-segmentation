@@ -11,7 +11,7 @@
 
 Segmenting **16,978 customers** into actionable groups based on spending behavior, demographics, and engagement patterns using **K-Means++ clustering**. The project follows a full data science pipeline — from exploratory analysis and feature engineering to model selection and business interpretation — identifying **4 distinct customer segments** that enable targeted marketing strategies.
 
-> **Academic Context:** Data Mining I, Master's in Data Science & Advanced Analytics — Nova IMS (2025/2026)
+> **Academic Context:** Data Mining I, MSc Information Management (Business Intelligence) — Nova IMS (2025/2026)
 
 ---
 
@@ -154,7 +154,7 @@ The full academic report (PDF) with detailed methodology, results, and business 
 
 ## Authors
 
-**Group 21** — Data Mining I, Master's in Data Science & Advanced Analytics  
+**Group 21** — Data Mining I  
 Nova IMS — Universidade Nova de Lisboa (2025/2026)
 
 - [Diogo Vasconcelos](https://github.com/diogovasconcelosmerca)
